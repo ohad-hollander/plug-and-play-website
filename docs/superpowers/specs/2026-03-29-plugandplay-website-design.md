@@ -80,12 +80,11 @@ All transitions: `0.2s ease-in-out`
 ```
 
 ### Nav Scroll Behavior
-JS adds class `.scrolled` to `<nav>` when `window.scrollY > 80`. CSS:
+JS adds class `.scrolled` to `<nav>` when `window.scrollY > 80`, removes it when `< 80`. CSS:
 ```css
 nav { background: transparent; transition: background-color 0.3s ease; }
-nav.scrolled { background: #1a1a1a; }
+nav.scrolled { background: rgba(26, 26, 26, 0.97); }
 ```
-Reverts to transparent when scroll returns to < 80px.
 
 ---
 
