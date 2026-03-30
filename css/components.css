@@ -143,7 +143,7 @@
 .navbar__drawer-close {
   position: absolute;
   top: var(--spacing-md);
-  left: var(--spacing-md);
+  right: var(--spacing-md);
   font-size: 24px;
   color: var(--color-cream);
   background: none;
@@ -297,7 +297,7 @@
 }
 .show-item__tickets:hover { background: var(--color-accent); color: var(--color-primary); }
 .shows-strip__all {
-  margin-right: auto;
+  margin-left: auto;
   font-family: var(--font-heading);
   font-size: 13px;
   color: var(--color-accent);
@@ -394,6 +394,7 @@
   align-items: center;
   justify-content: center;
 }
+.member-card__fallback.show { display: flex; }
 .member-card__name {
   font-family: var(--font-heading);
   font-size: 16px;
@@ -462,6 +463,7 @@
 .no-shows-msg { color: var(--color-gray-mid); font-size: 15px; padding: var(--spacing-md) 0; }
 
 .accordion-item { border-bottom: 1px solid #2a2a2a; opacity: 0.6; }
+.accordion-item.open { opacity: 1; }
 .accordion-header {
   display: flex;
   align-items: center;
@@ -483,7 +485,7 @@
   min-width: 80px;
 }
 .accordion-header__venue { font-size: 15px; color: inherit; }
-.accordion-header__icon { margin-right: auto; font-size: 14px; transition: transform var(--transition); }
+.accordion-header__icon { margin-left: auto; font-size: 14px; transition: transform var(--transition); }
 .accordion-item.open .accordion-header__icon { transform: rotate(180deg); }
 .accordion-body {
   max-height: 0;
