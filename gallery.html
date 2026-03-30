@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plug & Play — גלריית תמונות">
+  <title>גלריה | Plug & Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.5.0/css/glightbox.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar" aria-label="ניווט ראשי">
+    <ul class="navbar__links">
+      <li><a href="index.html">בית</a></li>
+      <li><a href="about.html">אודות</a></li>
+      <li><a href="music.html">מוזיקה</a></li>
+      <li><a href="gallery.html" class="active">גלריה</a></li>
+      <li><a href="shows.html">הופעות</a></li>
+      <li><a href="contact.html">צור קשר</a></li>
+    </ul>
+    <a href="index.html" class="navbar__logo">PLUG &amp; PLAY</a>
+    <a href="contact.html" class="btn btn-primary navbar__cta desktop-only">הזמן הופעה</a>
+    <button class="navbar__hamburger" id="hamburger" aria-label="פתח תפריט" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="navbar__overlay" id="nav-overlay"></div>
+  <nav class="navbar__drawer" id="nav-drawer" aria-label="תפריט נייד">
+    <button class="navbar__drawer-close" id="nav-close" aria-label="סגור תפריט">✕</button>
+    <a href="index.html">בית</a>
+    <a href="about.html">אודות</a>
+    <a href="music.html">מוזיקה</a>
+    <a href="gallery.html" class="active">גלריה</a>
+    <a href="shows.html">הופעות</a>
+    <a href="contact.html">צור קשר</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">הזמן הופעה</a>
+  </nav>
+
+  <main>
+    <section style="padding: var(--spacing-xl) var(--spacing-md);">
+      <div class="container">
+        <div class="section-heading">
+          <span class="label-tag">תמונות</span>
+          <h1 style="font-family:var(--font-heading);font-size:48px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--color-cream);margin-bottom:8px;">גלריה</h1>
+          <div class="section-heading__divider"></div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar" role="group" aria-label="סינון גלריה">
+          <button class="filter-btn active" data-filter="הכל">הכל</button>
+          <button class="filter-btn" data-filter="הופעות">הופעות</button>
+          <button class="filter-btn" data-filter="חזרות">חזרות</button>
+          <button class="filter-btn" data-filter="אחר">אחר</button>
+        </div>
+
+        <!-- Masonry Grid -->
+        <div class="masonry-grid" id="gallery-grid"><!-- rendered by JS --></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__logo">PLUG &amp; PLAY</div>
+        <p class="footer__desc">להקת רוק ישראלית. מוזיקה, אנרגיה, הופעות חיות.</p>
+      </div>
+      <div>
+        <ul class="footer__nav">
+          <li><a href="index.html">בית</a></li>
+          <li><a href="about.html">אודות</a></li>
+          <li><a href="music.html">מוזיקה</a></li>
+          <li><a href="gallery.html">גלריה</a></li>
+          <li><a href="shows.html">הופעות</a></li>
+          <li><a href="contact.html">צור קשר</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__socials">
+          <a href="#" class="footer__social-link" aria-label="Instagram" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Facebook" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="footer__social-link" aria-label="YouTube" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="footer__social-link" aria-label="TikTok" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Plug & Play. כל הזכויות שמורות.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.5.0/js/glightbox.min.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    initGallery();
+  </script>
+</body>
+</html>
