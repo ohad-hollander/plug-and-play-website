@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plug & Play — הזמנת הופעה ויצירת קשר">
+  <title>צור קשר | Plug & Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar" aria-label="ניווט ראשי">
+    <ul class="navbar__links">
+      <li><a href="index.html">בית</a></li>
+      <li><a href="about.html">אודות</a></li>
+      <li><a href="music.html">מוזיקה</a></li>
+      <li><a href="gallery.html">גלריה</a></li>
+      <li><a href="shows.html">הופעות</a></li>
+      <li><a href="contact.html" class="active">צור קשר</a></li>
+    </ul>
+    <a href="index.html" class="navbar__logo">PLUG &amp; PLAY</a>
+    <a href="contact.html" class="btn btn-primary navbar__cta desktop-only">הזמן הופעה</a>
+    <button class="navbar__hamburger" id="hamburger" aria-label="פתח תפריט" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="navbar__overlay" id="nav-overlay"></div>
+  <nav class="navbar__drawer" id="nav-drawer" aria-label="תפריט נייד">
+    <button class="navbar__drawer-close" id="nav-close" aria-label="סגור תפריט">✕</button>
+    <a href="index.html">בית</a>
+    <a href="about.html">אודות</a>
+    <a href="music.html">מוזיקה</a>
+    <a href="gallery.html">גלריה</a>
+    <a href="shows.html">הופעות</a>
+    <a href="contact.html" class="active">צור קשר</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">הזמן הופעה</a>
+  </nav>
+
+  <main>
+    <section style="padding: var(--spacing-xl) var(--spacing-md);">
+      <div class="container">
+        <div class="section-heading">
+          <span class="label-tag">בואו נדבר</span>
+          <h1 style="font-family:var(--font-heading);font-size:48px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--color-cream);margin-bottom:8px;">הזמנת הופעה</h1>
+          <div class="section-heading__divider"></div>
+        </div>
+
+        <!-- Success/Error messages (hidden by default) -->
+        <div id="form-success" class="form-message success" role="alert" aria-live="polite" style="display:none;">
+          תודה! נחזור אליך בהקדם.
+        </div>
+        <div id="form-error" class="form-message error" role="alert" aria-live="polite" style="display:none;">
+          שגיאה בשליחה. נסה שוב.
+        </div>
+
+        <form class="booking-form" id="booking-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="full-name">שם מלא *</label>
+            <input class="form-input" type="text" id="full-name" name="שם מלא" required minlength="2" autocomplete="name">
+            <span class="form-error-msg" id="err-full-name">נא להזין שם מלא</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="phone">טלפון *</label>
+            <input class="form-input" type="tel" id="phone" name="טלפון" required autocomplete="tel" placeholder="05X-XXXXXXX">
+            <span class="form-error-msg" id="err-phone">נא להזין מספר טלפון ישראלי תקין</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">אימייל *</label>
+            <input class="form-input" type="email" id="email" name="אימייל" required autocomplete="email">
+            <span class="form-error-msg" id="err-email">נא להזין כתובת אימייל תקינה</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="event-name">שם האירוע *</label>
+            <input class="form-input" type="text" id="event-name" name="שם האירוע" required minlength="3">
+            <span class="form-error-msg" id="err-event-name">נא להזין שם אירוע (לפחות 3 תווים)</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="event-date">תאריך מבוקש *</label>
+            <input class="form-input" type="date" id="event-date" name="תאריך מבוקש" required>
+            <span class="form-error-msg" id="err-event-date">נא לבחור תאריך עתידי</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="event-type">סוג האירוע *</label>
+            <select class="form-select" id="event-type" name="סוג האירוע" required>
+              <option value="">בחר סוג אירוע</option>
+              <option value="בר">בר</option>
+              <option value="מועדון">מועדון</option>
+              <option value="חתונה">חתונה</option>
+              <option value="פרטי">אירוע פרטי</option>
+              <option value="אחר">אחר</option>
+            </select>
+            <span class="form-error-msg" id="err-event-type">נא לבחור סוג אירוע</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="audience-size">גודל קהל</label>
+            <select class="form-select" id="audience-size" name="גודל קהל">
+              <option value="">לא ידוע</option>
+              <option value="עד 50">עד 50 אנשים</option>
+              <option value="50-150">50–150 אנשים</option>
+              <option value="150-500">150–500 אנשים</option>
+              <option value="מעל 500">מעל 500 אנשים</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">הודעה נוספת</label>
+            <textarea class="form-textarea" id="message" name="הודעה נוספת" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit-btn" id="submit-btn">
+            <span id="submit-text">שלח בקשה</span>
+            <div class="spinner" id="submit-spinner"></div>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__logo">PLUG &amp; PLAY</div>
+        <p class="footer__desc">להקת רוק ישראלית. מוזיקה, אנרגיה, הופעות חיות.</p>
+      </div>
+      <div>
+        <ul class="footer__nav">
+          <li><a href="index.html">בית</a></li>
+          <li><a href="about.html">אודות</a></li>
+          <li><a href="music.html">מוזיקה</a></li>
+          <li><a href="gallery.html">גלריה</a></li>
+          <li><a href="shows.html">הופעות</a></li>
+          <li><a href="contact.html">צור קשר</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__socials">
+          <a href="#" class="footer__social-link" aria-label="Instagram" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Facebook" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="footer__social-link" aria-label="YouTube" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="footer__social-link" aria-label="TikTok" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Plug & Play. כל הזכויות שמורות.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Set date minimum to today
+    const dateInput = document.getElementById('event-date');
+    dateInput.min = new Date().toISOString().split('T')[0];
+
+    // Validation rules
+    const phoneRegex = /^0(5[0-9]|[2-9])\d{7}$/;
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    function showError(inputId, errId) {
+      document.getElementById(inputId).classList.add('error');
+      document.getElementById(errId).classList.add('visible');
+    }
+    function clearError(inputId, errId) {
+      document.getElementById(inputId).classList.remove('error');
+      document.getElementById(errId).classList.remove('visible');
+    }
+
+    function validateForm() {
+      let valid = true;
+      const today = new Date().toISOString().split('T')[0];
+
+      const fullName = document.getElementById('full-name').value.trim();
+      if (fullName.length < 2) { showError('full-name','err-full-name'); valid = false; } else clearError('full-name','err-full-name');
+
+      const phone = document.getElementById('phone').value.trim();
+      if (!phoneRegex.test(phone)) { showError('phone','err-phone'); valid = false; } else clearError('phone','err-phone');
+
+      const email = document.getElementById('email').value.trim();
+      if (!emailRegex.test(email)) { showError('email','err-email'); valid = false; } else clearError('email','err-email');
+
+      const eventName = document.getElementById('event-name').value.trim();
+      if (eventName.length < 3) { showError('event-name','err-event-name'); valid = false; } else clearError('event-name','err-event-name');
+
+      const eventDate = document.getElementById('event-date').value;
+      if (!eventDate || eventDate < today) { showError('event-date','err-event-date'); valid = false; } else clearError('event-date','err-event-date');
+
+      const eventType = document.getElementById('event-type').value;
+      if (!eventType) { showError('event-type','err-event-type'); valid = false; } else clearError('event-type','err-event-type');
+
+      return valid;
+    }
+
+    function setFormState(state) {
+      const btn = document.getElementById('submit-btn');
+      const spinner = document.getElementById('submit-spinner');
+      const text = document.getElementById('submit-text');
+      const fields = document.querySelectorAll('.form-input, .form-select, .form-textarea');
+
+      if (state === 'sending') {
+        btn.disabled = true;
+        spinner.style.display = 'block';
+        text.textContent = 'שולח...';
+        fields.forEach(f => f.disabled = true);
+      } else if (state === 'default') {
+        btn.disabled = false;
+        spinner.style.display = 'none';
+        text.textContent = 'שלח בקשה';
+        fields.forEach(f => f.disabled = false);
+      }
+    }
+
+    document.getElementById('booking-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      document.getElementById('form-success').style.display = 'none';
+      document.getElementById('form-error').style.display = 'none';
+
+      if (!validateForm()) return;
+
+      setFormState('sending');
+
+      try {
+        const formData = new FormData(e.target);
+        const res = await fetch('https://formspree.io/f/FORM_ID_HERE', {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' },
+        });
+
+        if (res.ok) {
+          document.getElementById('booking-form').style.display = 'none';
+          document.getElementById('form-success').style.display = 'block';
+        } else {
+          throw new Error('Server error');
+        }
+      } catch (err) {
+        setFormState('default');
+        document.getElementById('form-error').style.display = 'block';
+      }
+    });
+  </script>
+</body>
+</html>
