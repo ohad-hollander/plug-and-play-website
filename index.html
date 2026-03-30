@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plug & Play — להקת רוק ישראלית. הופעות, מוזיקה, גלריה ויצירת קשר.">
+  <title>Plug & Play | להקת רוק ישראלית</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" aria-label="ניווט ראשי">
+    <ul class="navbar__links">
+      <li><a href="index.html" class="active">בית</a></li>
+      <li><a href="about.html">אודות</a></li>
+      <li><a href="music.html">מוזיקה</a></li>
+      <li><a href="gallery.html">גלריה</a></li>
+      <li><a href="shows.html">הופעות</a></li>
+      <li><a href="contact.html">צור קשר</a></li>
+    </ul>
+    <a href="index.html" class="navbar__logo">PLUG &amp; PLAY</a>
+    <a href="contact.html" class="btn btn-primary navbar__cta desktop-only">הזמן הופעה</a>
+    <button class="navbar__hamburger" id="hamburger" aria-label="פתח תפריט" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="navbar__overlay" id="nav-overlay"></div>
+  <nav class="navbar__drawer" id="nav-drawer" aria-label="תפריט נייד">
+    <button class="navbar__drawer-close" id="nav-close" aria-label="סגור תפריט">✕</button>
+    <a href="index.html">בית</a>
+    <a href="about.html">אודות</a>
+    <a href="music.html">מוזיקה</a>
+    <a href="gallery.html">גלריה</a>
+    <a href="shows.html">הופעות</a>
+    <a href="contact.html">צור קשר</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">הזמן הופעה</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero__content">
+      <span class="label-tag">Israeli Rock Band</span>
+      <h1 class="hero__title">PLUG &amp; PLAY</h1>
+      <div class="hero__divider"></div>
+      <p class="hero__subtitle">להקת רוק ישראלית</p>
+      <div class="hero__buttons">
+        <a href="shows.html" class="btn btn-primary">הופעות קרובות</a>
+        <a href="music.html" class="btn btn-secondary">שמע אותנו</a>
+      </div>
+    </div>
+    <a href="#shows-strip" class="hero__scroll-arrow" aria-label="גלול למטה">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- SHOWS STRIP -->
+  <div class="shows-strip" id="shows-strip">
+    <div class="shows-strip__inner">
+      <span class="shows-strip__label">הופעות קרובות</span>
+      <div id="home-shows"><!-- rendered by JS --></div>
+      <a href="shows.html" class="shows-strip__all">כל ההופעות ←</a>
+    </div>
+  </div>
+
+  <!-- VIDEO PREVIEW -->
+  <section style="padding: var(--spacing-xl) var(--spacing-md); background: var(--color-primary);">
+    <div class="container">
+      <div class="section-heading">
+        <span class="label-tag">ראה אותנו</span>
+        <h2>סרטונים</h2>
+        <div class="section-heading__divider"></div>
+      </div>
+      <div class="video-grid video-grid--3col" id="home-videos"><!-- rendered by JS --></div>
+      <div style="text-align:center; margin-top: var(--spacing-lg);">
+        <a href="music.html" class="btn btn-secondary">לכל הסרטונים ←</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__logo">PLUG &amp; PLAY</div>
+        <p class="footer__desc">להקת רוק ישראלית. מוזיקה, אנרגיה, הופעות חיות.</p>
+      </div>
+      <div>
+        <ul class="footer__nav">
+          <li><a href="index.html">בית</a></li>
+          <li><a href="about.html">אודות</a></li>
+          <li><a href="music.html">מוזיקה</a></li>
+          <li><a href="gallery.html">גלריה</a></li>
+          <li><a href="shows.html">הופעות</a></li>
+          <li><a href="contact.html">צור קשר</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__socials">
+          <a href="#" class="footer__social-link" aria-label="Instagram" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Facebook" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="footer__social-link" aria-label="YouTube" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="footer__social-link" aria-label="TikTok" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Plug & Play. כל הזכויות שמורות.</p>
+  </footer>
+
+  <script src="js/music.js"></script>
+  <script src="js/shows.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Render shows strip (first 2 upcoming)
+    const homeShows = getUpcomingShows().slice(0, 2);
+    const homeShowsEl = document.getElementById('home-shows');
+    if (homeShows.length === 0) {
+      homeShowsEl.innerHTML = '<span style="color:var(--color-gray-mid);font-size:14px;">אין הופעות קרובות כרגע</span>';
+    } else {
+      homeShowsEl.innerHTML = homeShows.map(renderShowsStripItem).join('');
+    }
+
+    // Render video preview (first 3)
+    const homeVideos = videos.slice(0, 3);
+    document.getElementById('home-videos').innerHTML = homeVideos.map(v => `
+      <div>
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/${v.id}"
+            title="${v.title}"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-card__title">${v.title}</div>
+        <div class="video-card__desc">${v.description}</div>
+      </div>
+    `).join('');
+  </script>
+</body>
+</html>
