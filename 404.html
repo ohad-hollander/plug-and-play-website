@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — הדף לא נמצא | Plug & Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar" aria-label="ניווט ראשי">
+    <ul class="navbar__links">
+      <li><a href="index.html">בית</a></li>
+      <li><a href="about.html">אודות</a></li>
+      <li><a href="music.html">מוזיקה</a></li>
+      <li><a href="gallery.html">גלריה</a></li>
+      <li><a href="shows.html">הופעות</a></li>
+      <li><a href="contact.html">צור קשר</a></li>
+    </ul>
+    <a href="index.html" class="navbar__logo">PLUG &amp; PLAY</a>
+    <a href="contact.html" class="btn btn-primary navbar__cta desktop-only">הזמן הופעה</a>
+    <button class="navbar__hamburger" id="hamburger" aria-label="פתח תפריט" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="navbar__overlay" id="nav-overlay"></div>
+  <nav class="navbar__drawer" id="nav-drawer" aria-label="תפריט נייד">
+    <button class="navbar__drawer-close" id="nav-close" aria-label="סגור תפריט">✕</button>
+    <a href="index.html">בית</a>
+    <a href="about.html">אודות</a>
+    <a href="music.html">מוזיקה</a>
+    <a href="gallery.html">גלריה</a>
+    <a href="shows.html">הופעות</a>
+    <a href="contact.html">צור קשר</a>
+  </nav>
+
+  <main>
+    <div class="not-found">
+      <h1>404</h1>
+      <h2>הדף לא נמצא</h2>
+      <p>הדף שחיפשת אינו קיים או הוסר.</p>
+      <a href="index.html" class="btn btn-primary">חזרה לדף הבית</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__logo">PLUG &amp; PLAY</div>
+        <p class="footer__desc">להקת רוק ישראלית. מוזיקה, אנרגיה, הופעות חיות.</p>
+      </div>
+      <div>
+        <ul class="footer__nav">
+          <li><a href="index.html">בית</a></li>
+          <li><a href="about.html">אודות</a></li>
+          <li><a href="music.html">מוזיקה</a></li>
+          <li><a href="gallery.html">גלריה</a></li>
+          <li><a href="shows.html">הופעות</a></li>
+          <li><a href="contact.html">צור קשר</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__socials">
+          <a href="#" class="footer__social-link" aria-label="Instagram" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Facebook" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="footer__social-link" aria-label="YouTube" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="footer__social-link" aria-label="TikTok" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Plug & Play. כל הזכויות שמורות.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
