@@ -1,5 +1,18 @@
 /* css/pages.css — Page-specific styles */
 
+/* Home page — hero logo */
+.hero__logo {
+  width: 480px;
+  max-width: 85vw;
+  height: auto;
+  display: block;
+  margin-bottom: var(--spacing-sm);
+}
+
+@media (max-width: 767px) {
+  .hero__logo { width: 280px; }
+}
+
 /* About page — story grid stacks on mobile */
 @media (max-width: 767px) {
   .about-story-grid {
